@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Requires Matomo 6.
+
 ### Added
 
 - JavaScript errors, unhandled promise rejections and resources that fail to load are tracked through the JavaScript tracker.

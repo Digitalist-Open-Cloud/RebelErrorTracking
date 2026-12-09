@@ -1,10 +1,10 @@
 {
     "name": "RebelErrorTracking",
     "description": "Track JavaScript errors and other errors the browser can capture on the sites you measure.",
-    "version": "5.1.2",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.0.0-stable,<6.0.0-b1",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1",
         "php": ">=8.3.0"
     },
     "authors": [
