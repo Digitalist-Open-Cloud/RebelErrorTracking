@@ -1,0 +1,46 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Error Tracking"
+url: "https://github.com/Digitalist-Open-Cloud/RebelErrorTracking"
+platforms:
+  - web
+categories:
+  - data-analytics
+  - it-development
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Tracks JavaScript errors and other errors the browser can capture on the websites you measure with Matomo."
+    longDescription: |
+      Rebel Error Tracking is a plugin for Matomo that tracks the errors that happen in the
+      browsers of your visitors: JavaScript errors with file, line, column and stack trace,
+      promises rejected without being handled, images, scripts and stylesheets that fail to
+      load, and violations of the Content Security Policy of the website. It adds itself to
+      the JavaScript tracker of Matomo.
+    features:
+      - "JavaScript errors with stack traces"
+      - "Unhandled promise rejections"
+      - "Resources that fail to load"
+      - "Content Security Policy violations"
+      - "Optional reports from the browser about deprecated features"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
